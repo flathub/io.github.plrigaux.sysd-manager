@@ -46,6 +46,6 @@ modules:
   sources:
   - type: git
     url: https://github.com/plrigaux/sysd-manager.git
-    tag: v2.28.2
-    commit: ece02ddc0113d26e285a95ef876cf108abcd47ef
+    tag: v2.29.0
+    commit: b98083c7757feaa5c8ba36ef7d3a7f77212d7873
   - cargo-sources.json
